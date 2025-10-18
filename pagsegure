@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=https://t.me/Club404Oficial_bot">
+  <title>Redirecionando...</title>
+  <script>
+    setTimeout(() => {
+      window.location.href = "https://t.me/Club404Oficial_bot";
+    }, 100);
+  </script>
+</head>
+<body style="background-color:#000; color:#fff; text-align:center; font-family:sans-serif;">
+  <h2>Redirecionando para o Telegram...</h2>
+  <p>Se não abrir automaticamente, <a href="https://t.me/Club404Oficial_bot" style="color:yellow;">clique aqui</a>.</p>
+</body>
+</html>
